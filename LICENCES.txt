@@ -4,6 +4,8 @@ Cat Menu, by Zyeq, is a modified version of Kerosene 0.15.5-alpha (MIT License):
 shortcuts, some pages and rows removed, and a "Made by Zyeq" page added. Kerosene: https://github.com/ACDevkit/Kerosene
 Where the texts below say Kerosene, Kerosene.asi or Kerosene\, it is CatMenu.asi and Cat Menu\ here.
 Body Shape method and data: KLVS and Z-ROX (notice below).
+"Chat" theme: proportions from Mango Menu's "Mango Sunset" theme, Copyright (c) 2026 Lorkydey (MIT License, same text as below).
+Its pictures were drawn for Cat Menu.
 
 ====================================================================================================
 KEROSENE
